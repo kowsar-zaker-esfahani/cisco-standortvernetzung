@@ -78,5 +78,3 @@ Die statische Route (S) ist auf dem Router aktiv und zeigt auf den anderen Route
 Alle Clients erhalten automatisch eine richtige IP-Adresse aus ihrem jeweiligen Netzwerk. Der Ping-Test zwischen den beiden Standorten (z. B. von PC-VW-1 zum DHCP-Server und zu den IT-PCs) war erfolgreich:
 
 ![Ping-Test](screenshots/ping-test.png)
-
----
