@@ -80,7 +80,3 @@ Alle Clients erhalten automatisch eine richtige IP-Adresse aus ihrem jeweiligen 
 ![Ping-Test](screenshots/ping-test.png)
 
 ---
-
-## Dateien im Repository
-* cisco-standortvernetzung-static-routing.pkt – Cisco Packet Tracer Projektdatei
-* images/ – Screenshots der Topologie, Konfiguration und Tests
